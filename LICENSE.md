@@ -1,7 +1,7 @@
 # Posty
 
 **END USER LICENSE AGREEMENT · 소프트웨어 사용권 계약서**  
-Version 1.0 · Effective Date: 2026
+Version 1.1 · Effective Date: 2026-12-18
 
 Copyright (c) 2026 Velvitty(연이). All Rights Reserved.
 
@@ -49,9 +49,9 @@ The following are strictly prohibited without explicit written permission from t
 
 ## ARTICLE 04 — Modifications · 수정
 
-The User may modify the source code for personal study only. Modified versions must retain all original copyright notices. Distribution of any modified version is strictly prohibited.
+The User may not modify the source code without the Author's prior written permission, even for personal study. Modified versions must retain all original copyright notices. Distribution of any modified version is strictly prohibited.
 
-사용자는 개인적인 학습 목적에 한하여 소스 코드를 수정할 수 있습니다. 수정된 버전에는 모든 원본 저작권 표시를 유지해야 합니다. 수정된 버전의 배포는 엄격히 금지됩니다.
+개인 학습 목적이라도 저작자의 사전 서면 허가 없이 소스 코드를 수정할 수 없습니다. 수정된 버전에는 모든 원본 저작권 표시를 유지해야 합니다. 수정된 버전의 배포는 엄격히 금지됩니다.
 
 ## ARTICLE 05 — Intellectual Property · 지적 재산권
 
