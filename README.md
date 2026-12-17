@@ -910,6 +910,8 @@ Copyright (c) 2026 Velvitty(연이). All Rights Reserved.
 4. **상업적 이용 금지.** 원작자의 서면 허가 없는 모든 상업적 이용은 금지됩니다.
 5. **사용자 저작물.** Posty로 쓴 줄거리와 원고의 권리는 쓴 사람에게 있으며, 원작자는 이에 대해 어떠한 권리도 주장하지 않습니다.
 
+개인의 비영리 소스 코드 열람·분석은 무료입니다. 프리랜서와 1인 사업자가 혼자 하는 업무를 포함해 업무·단체·상업적 이용은 모두 사전에 유료 계약을 맺어야 합니다. 역공학·디스어셈블·디컴파일·역난독화는 유료 계약으로도 허용되지 않습니다.
+
 전문은 [LICENSE.md](LICENSE.md)에 있습니다.
 
 **상표.** Microsoft Word는 Microsoft Corporation의, Google Chrome은 Google LLC의 상표입니다. Posty는 워드프로세서가 열 수 있도록 Office Open XML(DOCX) 형식으로 파일을 쓸 뿐이며 해당 회사와 관계가 없습니다.
