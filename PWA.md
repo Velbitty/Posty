@@ -27,7 +27,7 @@ HTTPS 또는 localhost에서 앱을 한 번 열고 설치 메뉴에서 **오프�
 
 ## Posty 업데이트 인수인계
 
-[Posty 열기](https://posty.yeon.at/) · [설치 및 업데이트](https://posty.yeon.at/update.html)
+[Posty 열기](https://posty.yeony.app/) · [설치 및 업데이트](https://posty.yeony.app/update.html)
 
 Creative Suite는 앱의 독립 주소로 직접 연결합니다. 앱을 Suite에 다시 묶거나 `?open=` 경유 링크를 만들지 마세요. Suite에서 설치나 업데이트를 선택하면 앱의 `/update.html`을 엽니다.
 
